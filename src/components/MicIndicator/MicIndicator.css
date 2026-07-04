@@ -1,0 +1,108 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 0 24px;
+  text-align: center;
+}
+
+.mic-shell {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mic-btn {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: border-color 0.3s ease, background 0.3s ease, color 0.3s ease;
+  z-index: 3;
+}
+.mic-btn svg {
+  width: 34px;
+  height: 34px;
+}
+
+.ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid var(--border-strong);
+  opacity: 0;
+  pointer-events: none;
+  /* Rings are positioned via inline style (transform/opacity) driven by a
+     streamed audio-level value — this transition just smooths between
+     consecutive streamed values, it's not an animation loop of its own. */
+  transition: transform 90ms linear, opacity 90ms linear, border-color 0.3s ease;
+}
+
+/* listening: calm green rings */
+.mic-shell.listening .mic-btn {
+  border-color: var(--accent);
+  background: var(--accent-dim);
+  color: var(--accent);
+}
+.mic-shell.listening .ring {
+  border-color: var(--accent);
+}
+
+/* processing: amber rings */
+.mic-shell.processing .mic-btn {
+  border-color: var(--amber);
+  background: var(--amber-dim);
+  color: var(--amber);
+}
+.mic-shell.processing .ring {
+  border-color: var(--amber);
+}
+
+.status-label {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-secondary);
+  letter-spacing: 0.03em;
+}
+.status-label .status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-dim);
+}
+.status-label.listening {
+  color: var(--accent);
+}
+.status-label.listening .status-dot {
+  background: var(--accent);
+  box-shadow: 0 0 6px var(--accent);
+}
+.status-label.processing {
+  color: var(--amber);
+}
+.status-label.processing .status-dot {
+  background: var(--amber);
+  box-shadow: 0 0 6px var(--amber);
+}
+
+.hero-note {
+  font-size: 11px;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  margin-top: 8px;
+}

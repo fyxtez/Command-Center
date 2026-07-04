@@ -1,0 +1,35 @@
+.bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+.bar-label .name {
+  color: var(--text-secondary);
+}
+.bar-label .score {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+.bar-track {
+  height: 6px;
+  background: var(--bg-elevated);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--border-strong);
+  border-radius: 3px;
+  transition: width 0.5s ease, background 0.3s ease;
+}
+.bar-fill.winner-exec {
+  background: var(--accent);
+}
+.bar-fill.winner-reject {
+  background: var(--red);
+}
+.bar-fill.winner-cooldown {
+  background: var(--amber);
+}

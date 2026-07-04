@@ -1,0 +1,92 @@
+.cmd-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 13px;
+  background: var(--bg-panel-2);
+}
+.cmd-card-row1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.cmd-main {
+  flex: 1;
+  min-width: 0;
+}
+.cmd-name-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.cmd-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+.cmd-id {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-dim);
+}
+.cmd-card-actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
+.mini-link {
+  background: none;
+  border: none;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-dim);
+  cursor: pointer;
+  padding: 3px 5px;
+}
+.mini-link:hover {
+  color: var(--accent);
+}
+.mini-link.danger:hover {
+  color: var(--red);
+}
+.cmd-aliases {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 9px;
+}
+.chip {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-secondary);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2px 6px;
+}
+.cmd-card-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-dim);
+}
+.footer-dot {
+  color: var(--border-strong);
+}
+.footer-stat.stale {
+  color: var(--amber);
+}
+.cooldown-badge {
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 10px;
+  background: var(--amber-dim);
+  color: var(--amber);
+  border: 1px solid var(--amber-border);
+}

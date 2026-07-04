@@ -1,0 +1,6 @@
+.command-registry {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}

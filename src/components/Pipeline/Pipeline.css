@@ -1,0 +1,65 @@
+.pipeline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin: 30px 0 8px;
+  padding: 20px 14px;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow-x: auto;
+}
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  flex: 1;
+  min-width: 70px;
+}
+.stage-node {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  transition: all 0.25s ease;
+  z-index: 2;
+}
+.stage-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-dim);
+  text-align: center;
+  letter-spacing: 0.02em;
+  transition: color 0.25s ease;
+}
+.stage-line {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  width: 100%;
+  height: 1px;
+  background: var(--border-strong);
+  z-index: 1;
+}
+.stage:last-child .stage-line {
+  display: none;
+}
+.stage.active .stage-node {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 8px var(--accent);
+}
+.stage.active .stage-label {
+  color: var(--accent);
+}
+.stage.rejected .stage-node {
+  background: var(--red);
+  border-color: var(--red);
+  box-shadow: 0 0 8px var(--red);
+}
+.stage.rejected .stage-label {
+  color: var(--red);
+}

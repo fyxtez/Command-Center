@@ -1,0 +1,51 @@
+.engine-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.es-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.es-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.es-stat {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  font-family: var(--font-mono);
+}
+.es-num {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.es-label {
+  font-size: 10.5px;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* status-dot color variants specific to connection state */
+.status-dot.connected {
+  background: var(--accent);
+  box-shadow: 0 0 6px var(--accent);
+}
+.status-dot.connecting {
+  background: var(--amber);
+  box-shadow: 0 0 6px var(--amber);
+}
+.status-dot.offline {
+  background: var(--text-dim);
+}
